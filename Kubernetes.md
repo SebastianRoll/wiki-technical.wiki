@@ -1,0 +1,7 @@
+- kubectl
+- kubeadm
+- kubelet
+- minikube
+- kubernetes operators
+- https://rook.io/
+- helm
