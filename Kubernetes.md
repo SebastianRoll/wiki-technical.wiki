@@ -22,5 +22,7 @@ In terms of Docker constructs, a pod is modelled as a group of Docker containers
 ### ReplicaSet
 A ReplicaSet ensures that a specified number of pod replicas are running at any given time.
 
+We recommend using Deployments instead of directly using ReplicaSets.
+
 ### Deployment
 Deploys ReplicaSets of Pods
